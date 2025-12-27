@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novelnest | Where Stories Feel at Home</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', Arial, sans-serif;
+            background-color: #f9f7f3;
+            color: #3b2f2f;
+        }
+
+        /* HEADER */
+        header {
+            background-color: #fff;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #3b2f2f;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #6b8e23;
+        }
+
+        /* HERO */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: #efe9dd;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .hero button {
+            padding: 12px 25px;
+            border: none;
+            margin: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #6b8e23;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .hero button:hover {
+            background-color: #556b2f;
+        }
+
+        /* SECTION */
+        section {
+            padding: 50px 40px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+
+        /* CATEGORIES */
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+
+        .category-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+        }
+
+        /* BOOK GRID */
+        .book-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 25px;
+        }
+
+        .book {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+        }
+
+        .book img {
+            width: 100%;
+            height: 240px;
+            background: #ddd;
+            border-radius: 5px;
+        }
+
+        .book h4 {
+            margin: 10px 0 5px;
+        }
+
+        /* WHY CHOOSE US */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+
+        .feature {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* NEWSLETTER */
+        .newsletter {
+            text-align: center;
+            background: #efe9dd;
+            padding: 50px 20px;
+        }
+
+        .newsletter input {
+            padding: 10px;
+            width: 250px;
+            margin-right: 10px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #3b2f2f;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        footer a {
+            color: #dcdcdc;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Novelnest</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Categories</a>
+        <a href="#">Bestsellers</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="cart.html"Go to Cart>Cart🛒</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Where Stories Feel at Home</h1>
+    <p>Discover novels across romance, mystery, fantasy & more.</p>
+    <button onclick="location.href='shop.html'">Shop Novels</button>
+    <button onclick="location.href='explore genres.html'">Explore Genres</button>
+</div>
+
+<section>
+    <h2 class="section-title">Popular Categories</h2>
+    <div class="categories">
+        <div class="category-card">📖 Romance</div>
+        <div class="category-card">🔍 Mystery</div>
+        <div class="category-card">🧙 Fantasy</div>
+        <div class="category-card">🌱 Young Adult</div>
+        <div class="category-card">🏛️ Classics</div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Bestsellers</h2>
+    <div class="book-grid">
+
+        <!-- It Ends With Us -->
+        <div class="book">
+            <img src="assets/it ends with us.jpeg" alt="It Ends With Us" />
+            <p><a href="https://www.amazon.in/ends-us-Colleen-Hoover/dp/B0BD859DB6">Buy It Ends With Us on Amazon India</a></p>
+            <h4>It Ends With Us</h4>
+            <p>Colleen Hoover</p>
+            <p>₹250 ⭐⭐⭐⭐⭐</p>
+             <button class="add-to-cart" onclick="addToCart('It Ends With Us', 499)">Add to Cart</button>
+        </div>
+
+        <!-- The Alchemist -->
+        <div class="book">
+            <img src="assets/the alchemist.jpeg" alt="The Alchemist">
+            <p><a href="https://www.amazon.in/s?k=The+Alchemist+Paulo+Coelho">Buy The Alchemist on Amazon India</a></p>
+            <h4>The Alchemist</h4>
+            <p>Paulo Coelho</p>
+            <p>₹253 ⭐⭐⭐⭐</p>
+            <button class="add-to-cart" onclick="addToCart('The Alchemist', 499)">Add to Cart</button>
+        </div>
+
+        <!-- Atomic Habits-->
+        <div class="book">
+            <img src="assets/atomic habits.jpeg" alt="Atomic Habits">
+            <p><a href="https://www.amazon.in/s?k=Atomic+Habits+James+Clear">Buy Atomic Habits on Amazon India</a></p>
+            <h4>Atomic Habits</h4>
+            <p>James Clear</p>
+            <p>₹299 ⭐⭐⭐⭐</p>
+            <button class="add-to-cart" onclick="addToCart('Atomic Habits', 499)">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Why Choose Novelnest?</h2>
+    <div class="features">
+        <div class="feature">📦 Carefully Packed Books</div>
+        <div class="feature">🚚 Fast Delivery</div>
+        <div class="feature">📚 Curated Collection</div>
+        <div class="feature">💬 Friendly Support</div>
+    </div>
+</section>
+
+<div class="newsletter">
+    <h2>Join the Novelnest Readers Club</h2>
+    <p>Get updates on new arrivals & offers</p>
+
+    <!-- Email subscription form -->
+    <form id="subscribe-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+    </form>
+    <br>
+
+    <!-- Login / Sign In links -->
+    <div class="auth-links">
+         <button onclick="window.location.href='login.html'">Login</button>
+         <button onclick="window.location.href='sign up.html'">Sign Up</button>
+    </div>
+</section>
+</div>
+
+<footer>
+    <p>© 2025 Novelnest</p>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms</a>
+    <a href="#">FAQs</a>
+</footer>
+
+</body>
+</html>
